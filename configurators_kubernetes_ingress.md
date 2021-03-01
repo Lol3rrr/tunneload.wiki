@@ -3,7 +3,7 @@ Loads the Route-Configurations from the Kubernetes Ingress ressource
 
 ## Setup
 ### CLI
-To enable the Kubernetes-Ingress-Configurator simply pass the `--kube.ingress` as an extra argument when starting Tunneload.
+To enable the Kubernetes-Ingress-Configurator simply pass `--kube.ingress` as an extra argument when starting Tunneload.
 
 ## Behaviour
 ### Priority
