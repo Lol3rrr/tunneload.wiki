@@ -14,6 +14,7 @@
   * [StripPrefix][middlewares_strip_prefix]
   * [AddHeaders][middlewares_add_headers]
   * [CORS][middlewares_cors]
+  * [Basic-Auth][middlewares_basic_auth]
 
 [home]: https://github.com/Lol3rrr/tunneload/wiki/Home
 
@@ -30,3 +31,4 @@
 [middlewares_strip_prefix]: https://github.com/Lol3rrr/tunneload/wiki/middlewares_strip_prefix
 [middlewares_add_headers]: https://github.com/Lol3rrr/tunneload/wiki/middlewares_add_headers
 [middlewares_cors]: https://github.com/Lol3rrr/tunneload/wiki/middlewares_cors
+[middlewares_basic_auth]: https://github.com/Lol3rrr/tunneload/wiki/middlewares_basic_auth
